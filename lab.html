@@ -180,7 +180,7 @@
 
     .collaborators {
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: clamp(12px, 2.4vw, 24px);
       margin-top: 26px;
     }
@@ -327,7 +327,7 @@
 
     .email:hover { color: var(--text); }
 
-    @media (min-width: 621px) {
+    @media (min-width: 850px) {
       .page { position: relative; min-height: max(100svh, 840px); }
       main {
         position: absolute;
@@ -336,6 +336,10 @@
         width: 100%;
         padding: 0;
       }
+    }
+
+    @media (min-width: 621px) and (max-width: 849px) {
+      .collaborators { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     @media (max-width: 620px) {
@@ -394,7 +398,7 @@
       <div class="recruitment">
         <p>
           We welcome curious students and researchers interested in bioinformatics,
-          biostatistics, causal inference, statistical genetics, and multi-omics data analysis.
+          biostatistics, causal inference, statistical genetics, multi-omics data analysis, and biobank data analysis.
         </p>
       </div>
       <div class="fields" aria-label="Collaborators"><span class="field">#collaborator</span></div>
@@ -429,6 +433,11 @@
           <img src="assets/collaborator-ju-sheng-hong.webp" width="300" height="300" alt="洪鉅昇 Ju-Sheng Hong">
           <span class="collaborator-name">洪鉅昇</span>
           <span class="collaborator-romanization">Ju-Sheng Hong</span>
+        </a>
+        <a class="collaborator" href="https://scholar.google.com/citations?hl=en&amp;user=HysSvGQAAAAJ" target="_blank" rel="noreferrer">
+          <img src="assets/collaborator-han-chih-hsieh.webp" width="600" height="600" alt="謝函芝 Tiffany (Han-Chih) Hsieh">
+          <span class="collaborator-name">謝函芝</span>
+          <span class="collaborator-romanization">Tiffany (Han-Chih) Hsieh</span>
         </a>
       </div>
     </main>
